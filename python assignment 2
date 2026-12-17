@@ -1,0 +1,856 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "a57ea7a8-d0f7-494a-8cd9-6947963e6683",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter purchase amount:  5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Discount: 0\n",
+      "Final amount: 5.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "amount = float(input(\"Enter purchase amount: \"))\n",
+    "\n",
+    "if amount < 100:\n",
+    "    discount = 0\n",
+    "elif amount <= 500:\n",
+    "    discount = amount * 0.10\n",
+    "else:\n",
+    "    discount = amount * 0.20\n",
+    "\n",
+    "final_amount = amount - discount\n",
+    "\n",
+    "print(\"Discount:\", discount)\n",
+    "print(\"Final amount:\", final_amount)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a0ffe787-70fb-41e3-8e85-bb3a291012b9",
+   "metadata": {},
+   "source": [
+    "##2. Traffic Light Simulation"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "a35563df-d314-47e1-9df5-a61c928941f6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter traffic light color:  6\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Invalid color\n"
+     ]
+    }
+   ],
+   "source": [
+    "color = input(\"Enter traffic light color: \")\n",
+    "\n",
+    "if color == \"Red\":\n",
+    "    print(\"Stop\")\n",
+    "elif color == \"Yellow\":\n",
+    "    print(\"Ready to move\")\n",
+    "elif color == \"Green\":\n",
+    "    print(\"Go\")\n",
+    "else:\n",
+    "    print(\"Invalid color\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9ea0042a-d1d6-403e-90dc-9d679e08eda3",
+   "metadata": {},
+   "source": [
+    "3. Grade Evaluation System"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "da10b39f-fdec-4793-b115-350c5333a4ca",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter your marks:  8\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Fail\n"
+     ]
+    }
+   ],
+   "source": [
+    "marks = int(input(\"Enter your marks: \"))\n",
+    "\n",
+    "if marks >= 90:\n",
+    "    print(\"Grade A\")\n",
+    "elif marks >= 75:\n",
+    "    print(\"Grade B\")\n",
+    "elif marks >= 50:\n",
+    "    print(\"Grade C\")\n",
+    "else:\n",
+    "    print(\"Fail\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "01996508-42bf-41cc-a2bd-57f051be18e2",
+   "metadata": {},
+   "source": [
+    "##4. Odd or Even and Divisibility Check"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "c0bfc2bd-bf21-4a20-9195-37443618751a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter a number:  5\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Odd number\n",
+      "Divisible by 5\n"
+     ]
+    }
+   ],
+   "source": [
+    "num = int(input(\"Enter a number: \"))\n",
+    "\n",
+    "if num % 2 == 0:\n",
+    "    print(\"Even number\")\n",
+    "else:\n",
+    "    print(\"Odd number\")\n",
+    "\n",
+    "if num % 5 == 0:\n",
+    "    print(\"Divisible by 5\")\n",
+    "else:\n",
+    "    print(\"Not divisible by 5\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7f209632-e802-4fc5-95d4-f9040039676e",
+   "metadata": {},
+   "source": [
+    "##5. Password Strength Checker"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "f73cf4a9-d477-44a2-8d2d-70a890174af6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter password:  7\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Weak password\n"
+     ]
+    }
+   ],
+   "source": [
+    "password = input(\"Enter password: \")\n",
+    "\n",
+    "if len(password) >= 8:\n",
+    "    print(\"Strong password\")\n",
+    "elif len(password) >= 5:\n",
+    "    print(\"Medium password\")\n",
+    "else:\n",
+    "    print(\"Weak password\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "94ed7463-0e9b-4f30-9f5b-5826e17887e8",
+   "metadata": {},
+   "source": [
+    "##6. Electricity Bill Calculator"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "ff7756f6-f47c-4497-af61-5c95e795d0de",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter electricity units:  7\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Electricity bill: 3.5\n"
+     ]
+    }
+   ],
+   "source": [
+    "units = int(input(\"Enter electricity units: \"))\n",
+    "\n",
+    "if units <= 100:\n",
+    "    bill = units * 0.5\n",
+    "elif units <= 200:\n",
+    "    bill = (100 * 0.5) + (units - 100) * 0.75\n",
+    "else:\n",
+    "    bill = (100 * 0.5) + (100 * 0.75) + (units - 200) * 1\n",
+    "\n",
+    "print(\"Electricity bill:\", bill)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "864e0d54-a1d2-4a3b-9a1d-a60c3e175bd1",
+   "metadata": {},
+   "source": [
+    "##Eligibility for Loan Approval"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "2b1a6cf7-9629-4ff5-a216-40d18f9f6b27",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter your age:  23\n",
+      "Enter monthly income:  50000\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Eligible for loan\n"
+     ]
+    }
+   ],
+   "source": [
+    "age = int(input(\"Enter your age: \"))\n",
+    "income = float(input(\"Enter monthly income: \"))\n",
+    "\n",
+    "if age >= 21 and age <= 60 and income >= 5000:\n",
+    "    print(\"Eligible for loan\")\n",
+    "else:\n",
+    "    print(\"Not eligible for loan\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4808cd74-ee22-4adc-b4cc-e40dc24d33c3",
+   "metadata": {},
+   "source": [
+    "##Temperature Alert System"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "5fa50618-78cc-46d3-8198-524142821072",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter temperature:  24\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Warm weather\n"
+     ]
+    }
+   ],
+   "source": [
+    "temp = float(input(\"Enter temperature: \"))\n",
+    "\n",
+    "if temp < 0:\n",
+    "    print(\"Freezing weather\")\n",
+    "elif temp <= 20:\n",
+    "    print(\"Cold weather\")\n",
+    "elif temp <= 30:\n",
+    "    print(\"Warm weather\")\n",
+    "else:\n",
+    "    print(\"Hot weather\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4b960e43-c0e3-4f8d-899b-7cf0246c6732",
+   "metadata": {},
+   "source": [
+    "##Leap Year check"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "6e134033-ff76-4e5f-b0d4-5a05ce76ae00",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter year:  2035\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Not a leap year\n"
+     ]
+    }
+   ],
+   "source": [
+    "year = int(input(\"Enter year: \"))\n",
+    "\n",
+    "if year % 4 == 0:\n",
+    "    if year % 100 == 0:\n",
+    "        if year % 400 == 0:\n",
+    "            print(\"Leap year\")\n",
+    "        else:\n",
+    "            print(\"Not a leap year\")\n",
+    "    else:\n",
+    "        print(\"Leap year\")\n",
+    "else:\n",
+    "    print(\"Not a leap year\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6dbc0723-c0ba-41af-b8f6-e274aa184032",
+   "metadata": {},
+   "source": [
+    "##12. Triangle Classification"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "6f3b45e1-eab2-495e-99df-4c224ef7d912",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter first side:  3\n",
+      "Enter second side:  5\n",
+      "Enter third side:  7\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Scalene triangle\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = int(input(\"Enter first side: \"))\n",
+    "b = int(input(\"Enter second side: \"))\n",
+    "c = int(input(\"Enter third side: \"))\n",
+    "\n",
+    "if a + b > c and b + c > a and a + c > b:\n",
+    "    if a == b and b == c:\n",
+    "        print(\"Equilateral triangle\")\n",
+    "    elif a == b or b == c or a == c:\n",
+    "        print(\"Isosceles triangle\")\n",
+    "    else:\n",
+    "        print(\"Scalene triangle\")\n",
+    "else:\n",
+    "    print(\"Invalid triangle\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a0dc69d2-dc8a-4837-92c4-4aad330dc1f5",
+   "metadata": {},
+   "source": [
+    "##Employee Bonus Calculator"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "ebe4d8a5-6823-46d7-ac90-fb18838e9e2a",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter years of experience:  50\n",
+      "Enter performance rating:  39\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "No bonus\n"
+     ]
+    }
+   ],
+   "source": [
+    "experience = int(input(\"Enter years of experience: \"))\n",
+    "rating = input(\"Enter performance rating: \")\n",
+    "\n",
+    "if experience >= 5:\n",
+    "    if rating == \"excellent\":\n",
+    "        print(\"20% bonus\")\n",
+    "    elif rating == \"good\":\n",
+    "        print(\"10% bonus\")\n",
+    "    else:\n",
+    "        print(\"No bonus\")\n",
+    "else:\n",
+    "    if rating == \"excellent\":\n",
+    "        print(\"5% bonus\")\n",
+    "    else:\n",
+    "        print(\"No bonus\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "65e2621d-c9c5-4d09-b193-47833adf9eb2",
+   "metadata": {},
+   "source": [
+    "##Password Strength Checker"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "284c07da-ee56-45b0-ad47-9c24b113c6fc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter password:  8\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Weak password\n"
+     ]
+    }
+   ],
+   "source": [
+    "password = input(\"Enter password: \")\n",
+    "\n",
+    "if len(password) >= 8:\n",
+    "    if any(ch.isdigit() for ch in password):\n",
+    "        if any(ch.isupper() for ch in password):\n",
+    "            print(\"Strong password\")\n",
+    "        else:\n",
+    "            print(\"Moderate password\")\n",
+    "    else:\n",
+    "        print(\"Moderate password\")\n",
+    "else:\n",
+    "    print(\"Weak password\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d03f696e-6e55-4c9f-9f29-070c1a514f48",
+   "metadata": {},
+   "source": [
+    "##15. Hospital Consultation Priority"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "54785801-c003-4fb2-af08-47bd3690b4d7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter temperature:  70\n",
+      "Enter oxygen level:  50\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "High priority\n"
+     ]
+    }
+   ],
+   "source": [
+    "temp = float(input(\"Enter temperature: \"))\n",
+    "oxygen = int(input(\"Enter oxygen level: \"))\n",
+    "\n",
+    "if oxygen < 90:\n",
+    "    print(\"High priority\")\n",
+    "else:\n",
+    "    if temp >= 39:\n",
+    "        print(\"Urgent\")\n",
+    "    else:\n",
+    "        print(\"Normal priority\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "14da0596-ff30-4674-b914-1d7891d29a48",
+   "metadata": {},
+   "source": [
+    "##16. Income Tax Slab Calculator"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "23400e44-0a08-4779-a005-95dcb673f62e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter annual income:  60000\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Total tax: 0\n"
+     ]
+    }
+   ],
+   "source": [
+    "income = float(input(\"Enter annual income: \"))\n",
+    "\n",
+    "if income <= 300000:\n",
+    "    tax = 0\n",
+    "elif income <= 700000:\n",
+    "    tax = (income - 300000) * 0.05\n",
+    "else:\n",
+    "    tax = (400000 * 0.05) + (income - 700000) * 0.10\n",
+    "\n",
+    "print(\"Total tax:\", tax)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ac96695e-53e7-42b3-b508-41fdc7a3b8cf",
+   "metadata": {},
+   "source": [
+    "##17. College Admission"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "3a9fcc16-6245-4807-9284-bb49b7567763",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter Maths marks:  67\n",
+      "Enter Physics marks:  98\n",
+      "Enter Chemistry marks:  90\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Eligible\n"
+     ]
+    }
+   ],
+   "source": [
+    "maths = int(input(\"Enter Maths marks: \"))\n",
+    "physics = int(input(\"Enter Physics marks: \"))\n",
+    "chemistry = int(input(\"Enter Chemistry marks: \"))\n",
+    "\n",
+    "total = maths + physics + chemistry\n",
+    "\n",
+    "if maths >= 60:\n",
+    "    if physics >= 50:\n",
+    "        if chemistry >= 50:\n",
+    "            if total >= 180:\n",
+    "                print(\"Eligible\")\n",
+    "            else:\n",
+    "                print(\"Not Eligible\")\n",
+    "        else:\n",
+    "            print(\"Not Eligible\")\n",
+    "    else:\n",
+    "        print(\"Not Eligible\")\n",
+    "else:\n",
+    "    print(\"Not Eligible\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c16e63c9-dbf5-4cb5-b8da-cd0b756bb06a",
+   "metadata": {},
+   "source": [
+    "##Online Food Delivery"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "291bad7d-e5c8-4c4c-8764-768d2e6d89d1",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter order amount:  500\n",
+      "Enter distance:  59\n",
+      "Are you a member? yes/no:  yes\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Delivery charge: 40\n",
+      "Total amount: 540.0\n"
+     ]
+    }
+   ],
+   "source": [
+    "amount = float(input(\"Enter order amount: \"))\n",
+    "distance = float(input(\"Enter distance: \"))\n",
+    "member = input(\"Are you a member? yes/no: \")\n",
+    "\n",
+    "if amount >= 500:\n",
+    "    if distance <= 5:\n",
+    "        delivery = 0\n",
+    "    else:\n",
+    "        delivery = 40\n",
+    "else:\n",
+    "    if member == \"yes\":\n",
+    "        delivery = 20\n",
+    "    else:\n",
+    "        delivery = 50\n",
+    "\n",
+    "print(\"Delivery charge:\", delivery)\n",
+    "print(\"Total amount:\", amount + delivery)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1db1a081-be6e-4f78-b575-e4f486772338",
+   "metadata": {},
+   "source": [
+    "##19. Insurance Premium Category"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "af09b5a9-d3c8-482e-b034-e17875fceea1",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdin",
+     "output_type": "stream",
+     "text": [
+      "Enter age:  23\n",
+      "Are you a smoker? yes/no:  no\n",
+      "Enter annual income:  50000\n"
+     ]
+    },
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "Low risk\n"
+     ]
+    }
+   ],
+   "source": [
+    "age = int(input(\"Enter age: \"))\n",
+    "smoking = input(\"Are you a smoker? yes/no: \")\n",
+    "income = float(input(\"Enter annual income: \"))\n",
+    "\n",
+    "if age < 30:\n",
+    "    if smoking == \"yes\":\n",
+    "        print(\"Medium risk\")\n",
+    "    else:\n",
+    "        print(\"Low risk\")\n",
+    "else:\n",
+    "    if income >= 500000:\n",
+    "        if smoking == \"yes\":\n",
+    "            print(\"High risk\")\n",
+    "        else:\n",
+    "            print(\"Low risk\")\n",
+    "    else:\n",
+    "        if smoking == \"yes\":\n",
+    "            print(\"High risk\")\n",
+    "        else:\n",
+    "            print(\"Medium risk\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "873f7389-2560-473a-8ea0-fad76e2557a3",
+   "metadata": {},
+   "source": []
+  },
+  {
+   "cell_type": "markdown",
+   "id": "39b603fb-1655-466c-a249-1f25e43a7dc7",
+   "metadata": {},
+   "source": [
+    "##Mini banking system"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "7f5d061d-83d4-4a08-bd01-e6c3993c3bea",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "account = input(\"Enter account type: \")\n",
+    "balance = float(input(\"Enter account balance: \"))\n",
+    "transaction = input(\"Enter transaction (deposit/withdrawal): \")\n",
+    "\n",
+    "if account == \"savings\":\n",
+    "    if transaction == \"deposit\":\n",
+    "        amount = float(input(\"Enter deposit amount: \"))\n",
+    "        if amount > 0:\n",
+    "            balance = balance + amount\n",
+    "            print(\"Deposit successful\")\n",
+    "        else:\n",
+    "            print(\"Invalid amount\")\n",
+    "    elif transaction == \"withdrawal\":\n",
+    "        amount = float(input(\"Enter withdrawal amount: \"))\n",
+    "        if amount > 0 and balance - amount >= 1000:\n",
+    "            balance = balance - amount\n",
+    "            print(\"Withdrawal successful\")\n",
+    "        else:\n",
+    "            print(\"Insufficient balance or invalid amount\")\n",
+    "    else:\n",
+    "        print(\"Invalid transaction\")\n",
+    "\n",
+    "elif account == \"current\":\n",
+    "    if transaction == \"deposit\":\n",
+    "        amount = float(input(\"Enter deposit amount: \"))\n",
+    "        if amount > 0:\n",
+    "            balance = balance + amount\n",
+    "            print(\"Deposit successful\")\n",
+    "        else:\n",
+    "            print(\"Invalid amount\")\n",
+    "    elif transaction == \"withdrawal\":\n",
+    "        amount = float(input(\"Enter withdrawal amount: \"))\n",
+    "        if amount > 0 and balance - amount >= 500:\n",
+    "            balance = balance - amount\n",
+    "            print(\"Withdrawal successful\")\n",
+    "        else:\n",
+    "            print(\"Insufficient balance or invalid amount\")\n",
+    "    else:\n",
+    "        print(\"Invalid transaction\")\n",
+    "else:\n",
+    "    print(\"Invalid account type\")\n",
+    "\n",
+    "print(\"Current balance:\", balance)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1aa89e92-57da-46f7-bb4e-706535e1c8e5",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
